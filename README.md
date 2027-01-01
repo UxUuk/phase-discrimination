@@ -10,7 +10,7 @@ We cannot distinguish |+⟩ from |−⟩ by measuring them directly in the compu
 
 ## With phase-flip noise
 
-A Pauli Z gate is applied to the qubit with probability p as noise. The success rate is the fraction of shots in which the prepared state is identified correctly. As p increases, the success rate decreases as 1 − p. This is because the Z gate changes |+⟩ to |-⟩ and |−⟩ to |+⟩, so the measurement result is flipped.
+A Pauli Z gate is applied to the qubit with probability p as noise. The success rate is the fraction of shots in which the prepared state is identified correctly. As p increases, the success rate decreases as 1 − p. This is because the Z gate changes |+⟩ to |−⟩ and |−⟩ to |+⟩, so the measurement result is flipped.
 
 ![Success rate vs. phase-flip probability](images/noise.png)
 
